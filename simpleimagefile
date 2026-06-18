@@ -1,0 +1,5 @@
+# Step 1: Use a tiny, lightweight Linux environment as the base
+FROM alpine:latest
+
+# Step 2: Run a simple echo command when the container starts
+CMD ["echo", "Hello! Your simple Docker image is working perfectly."]
